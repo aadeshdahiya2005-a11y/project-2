@@ -27,13 +27,19 @@ button{
 .contentbox{
     height:100px;
     width: 100px;
+    display: inline-block;
+    border: 2px solid black;
+    
 }
 footer{
     background-color: black;
     color: white;
     text-align:center;
 }
-
+#content
+{
+    height: 750px;
+}
 
 
 
